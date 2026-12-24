@@ -862,6 +862,8 @@
 
 + [廖雪峰官方网站](https://www.liaoxuefeng.com/)：上面主要是Python、Git、Java教程，都写得十分浅显易懂
 
++ [JLPT Read](https://jlptread.com/zh)：无广告日语分级阅读（JLPT N5–N1，每日更新故事与音频）及免登录免费工具（振假名转换、汉字笔顺动画、PDF 字帖、24 组词汇合集），支持中/繁/英/韩/法/西 6 语与 iOS/Android 客户端
+
 + [Programiz](https://www.programiz.com/)：国外的一个学习网站，主要包括Python、Java和等语言教程，讲得十分好
 
 + [阿西河前端教程](https://www.axihe.com/)：该网站主要是前端教程，涵盖大量前端知识
